@@ -1,0 +1,34 @@
+.todo__container {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.todo__container .todo {
+  background-color: #eee;
+  border-radius: 20px;
+  padding: 10px;
+  max-width: 600px;
+  display: flex;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.todo .todo-content {
+  display: flex;
+  gap: 10px;
+}
+.todo .btns {
+  display: flex;
+  gap: 10px;
+}
+.todo .btns button {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
