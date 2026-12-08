@@ -1,4 +1,10 @@
-.todo__container {
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* .todo__container {
   padding: 50px;
   display: flex;
   flex-direction: column;
@@ -31,4 +37,4 @@
   padding: 8px 20px;
   border-radius: 8px;
   cursor: pointer;
-}
+} */
