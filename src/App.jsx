@@ -23,13 +23,14 @@ export default App;
 // import Counter from "./Topic-8 useRef Hook/Counter";
 // import Home from "./Topic-10 API Calling/Home";
 // import Product from "./Topic-11 API Calling-2/Product";
+// import Parent from "./Topic-12 React Optimization(Part-1)/Parent";
 
-import Parent from "./Topic-12 React Optimization(Part-1)/Parent";
+import Home from "./Topic-13 useMemo Internals/Home";
 
 const App = () => {
   return (
     <div>
-      <Parent />
+      <Home />
     </div>
   );
 };

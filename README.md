@@ -1520,5 +1520,6 @@ useRef is a React Hook used to store mutable values that persist across re-rende
 **Introduction to Debugging with Chrome DevTools:** https://developer.chrome.com/docs/devtools/
 
 **Medium Article:** https://medium.com/@ignatovich.dm/what-senior-frontend-engineers-need-to-know-53cf15c4c611
-#   R e a c t - B a t c h - 1 2 P M  
+#   R e a c t - B a t c h - 1 2 P M 
+ 
  
