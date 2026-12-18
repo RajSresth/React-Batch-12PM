@@ -24,13 +24,14 @@ export default App;
 // import Home from "./Topic-10 API Calling/Home";
 // import Product from "./Topic-11 API Calling-2/Product";
 // import Parent from "./Topic-12 React Optimization(Part-1)/Parent";
+// import Home from "./Topic-13 useMemo Internals/Home";
 
-import Home from "./Topic-13 useMemo Internals/Home";
+import CompA from "./Topic-15 Context API/CompA";
 
 const App = () => {
   return (
     <div>
-      <Home />
+      <CompA />
     </div>
   );
 };
