@@ -1,15 +1,11 @@
 import React from "react";
 import CompD from "./CompD";
-import CountProvider from "./context/CountContext";
 
 const CompC = () => {
-  console.log("CompC");
   return (
     <div>
-      <h4>Component-C</h4>
-      <CountProvider>
-        <CompD />
-      </CountProvider>
+      <h4>CompC</h4>
+      <CompD />
     </div>
   );
 };
